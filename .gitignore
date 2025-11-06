@@ -1,0 +1,34 @@
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual envs
+.venv/
+venv/
+
+# Local environment / secrets
+.env
+
+# macOS
+.DS_Store
+
+# Editors / IDE
+.vscode/
+.idea/
+
+# Project outputs and large artifacts
+output/
+photos/
+photos_converted/
+*.jsonl
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.tmp
+*.bak
+
