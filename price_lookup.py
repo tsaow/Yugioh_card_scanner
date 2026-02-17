@@ -107,3 +107,4 @@ def lookup_card(ocr_name: Optional[str], set_code_hint: Optional[str]) -> Dict[s
         "prices": prices,
         "raw": best_card,
     }
+
